@@ -2,6 +2,7 @@ import { Box, Typography, Card, CardContent } from "@mui/material";
 import WorkspacePremiumIcon from "@mui/icons-material/WorkspacePremium";
 import SpaIcon from "@mui/icons-material/Spa";
 import FavoriteBorderIcon from "@mui/icons-material/FavoriteBorder";
+import aboutUs from "../assets/about-us.png";
 
 function AboutPage() {
   return (
@@ -44,11 +45,15 @@ function AboutPage() {
 
         <Box
           sx={{
+            position: "relative",
             minHeight: 300,
             bgcolor: "primary.light",
+            backgroundImage: `url(${aboutUs})`,
+            backgroundSize: "cover",
+            backgroundPosition: "center",
             borderRadius: 4,
           }}
-        />
+        ></Box>
       </Box>
       <Box
         component="section"
